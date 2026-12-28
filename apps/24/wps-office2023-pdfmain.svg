@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>WPS PDF</title>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="100%">
+      <stop stop-color="#fa5173"/>
+      <stop offset="1" stop-color="#d91b4b"/>
+    </linearGradient>
+    <linearGradient id="fold">
+      <stop stop-color="#ffdbe3"/>
+      <stop offset="1" stop-color="#ff9bb1"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(2 2) scale(0.5)">
+    <path fill="#90002d" opacity=".32" d="M0 37h40v2.5q0 1-1 1H1q-1 0-1-1Z"/>
+    <path fill="url(#paper)" d="M1 0H32.7Q33 0 33.4.3L39.6 5.3Q40 5.6 40 6V39Q40 40 39 40H1Q0 40 0 39V1Q0 0 1 0Z"/>
+  </g>
+  <g transform="translate(6 6) scale(0.5)" fill-rule="evenodd">
+    <path fill="url(#fold)" d="M9 10H14V23Q14 24 13 24H4Q0 24 0 20V14Q0 10 4 10ZM9 15H6Q5 15 5 16V18Q5 19 6 19H9Z"/>
+    <path fill="#fff1f4" d="M9 1Q9 0 10 0H20Q24 0 24 4V11Q24 15 20 15H14V23Q14 24 13 24H9ZM14 5V10H18Q19 10 19 9V6Q19 5 18 5Z"/>
+  </g>
+</svg>
