@@ -18,5 +18,5 @@
             <path d="M5.00877516,44 C4.45164402,44 4,43.5526348 4,43.0018463 L4,14.9981537 C4,14.4468886 4.44921875,14 5.00877516,14 L42.9912248,14 C43.548356,14 44,14.4473652 44,14.9981537 L44,43.0018463 C44,43.5531114 43.5507812,44 42.9912248,44 L5.00877516,44 Z" id="Rectangle-279" fill="url(#linearGradient-1)"></path>
         </g>
     </g>
-<g transform="translate(24 29) scale(0.8333333) translate(-12 -12)" stroke="#4B525A" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"><path d="M7 11V7a5 5 0 0 1 10 0M4 11h16v10H4zM9 14v4m3-4v4m3-4v4"/></g>
+<g transform="translate(24 29) scale(0.8333333) translate(-12 -12)" stroke="#4B525A" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"><path d="M8 11V7a5 5 0 0 1 9.6-2M4 11h16v10H4zM9 14v4m3-4v4m3-4v4"/></g>
 </svg>

@@ -25,5 +25,8 @@
             <path d="M11.9992831,118 C10.3428248,118 9,116.661655 9,115.009913 L9,40.9900874 C9,39.3387077 10.3511209,38 11.9992831,38 L116.000717,38 C117.657175,38 119,39.3383447 119,40.9900874 L119,115.009913 C119,116.661292 117.648879,118 116.000717,118 L11.9992831,118 Z" id="Rectangle-279" fill="url(#linearGradient-2)"></path>
         </g>
     </g>
-<g transform="translate(64 77) scale(2) translate(-12 -12)" stroke="#28A9FA" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"><path d="M7 5h10q4 0 5 12 0 5-6-1H8q-6 6-6 1Q3 5 7 5ZM5 11h5M7.5 8.5v5M15 12h.5M18 9h.5"/></g>
+<defs><g id="badge" stroke-linecap="round" stroke-linejoin="round"><path fill-rule="evenodd" stroke="none" d="M7 4h10q5 0 6 13 0 7-7 0H8q-7 7-7 0Q2 4 7 4ZM6 8v2H4v2h2v2h2v-2h2v-2H8V8zM14 12a1.4 1.4 0 1 0 2.8 0 1.4 1.4 0 1 0-2.8 0M17 9a1.4 1.4 0 1 0 2.8 0 1.4 1.4 0 1 0-2.8 0"/></g></defs>
+<use xlink:href="#badge" transform="translate(64 75) scale(1.9) translate(-12 -12)" fill="#1DA3F8" stroke="#1DA3F8"/>
+<use xlink:href="#badge" transform="translate(64 77) scale(1.9) translate(-12 -12)" fill="#81D4FE" stroke="#81D4FE"/>
+<use xlink:href="#badge" transform="translate(64 76) scale(1.9) translate(-12 -12)" fill="#3AB0FC" stroke="#3AB0FC"/>
 </svg>
