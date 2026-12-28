@@ -5,17 +5,17 @@
     <desc>Created with Sketch.</desc>
     <defs>
         <linearGradient x1="57.1541174%" y1="0%" x2="57.154119%" y2="100%" id="linearGradient-1">
-            <stop stop-color="#6AC4FF" offset="0%"></stop>
-            <stop stop-color="#6CCDFC" offset="96.2651467%"></stop>
-            <stop stop-color="#6AC4FF" offset="100%"></stop>
+            <stop stop-color="#FF9954" offset="0%"></stop>
+            <stop stop-color="#FFA263" offset="96.2651467%"></stop>
+            <stop stop-color="#FF9954" offset="100%"></stop>
         </linearGradient>
     </defs>
     <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
         <g id="folder">
-            <polygon id="Combined-Shape" fill="#6AC4FF" points="13 3 18 3 18 17.9951324 4 17.9951324 4 4 12 4"></polygon>
+            <polygon id="Combined-Shape" fill="#FF9954" points="13 3 18 3 18 17.9951324 4 17.9951324 4 4 12 4"></polygon>
             <polygon id="Rectangle-279" fill="#FFFFFF" points="3 18 3.00000001 5 19.0000007 5 19.0000007 18"></polygon>
             <polygon id="Rectangle-279" fill="url(#linearGradient-1)" points="2 19 2 6 20 6 20 19"></polygon>
         </g>
     </g>
-<g transform="translate(11 12.5) scale(0.5) translate(-12 -12)" stroke="#2CA7F8" fill="none" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9h15v5a7.5 6 0 0 1-15 0ZM18 10q9 0 1 6M2 22h18M8 6q-2-2 0-4m5 4q-2-2 0-4"/></g>
+<g transform="translate(11 12.5) scale(0.5) translate(-12 -12)" stroke="#A86537" fill="none" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9h15v5a7.5 6 0 0 1-15 0ZM18 10q9 0 1 6M2 22h18M8 6q-2-2 0-4m5 4q-2-2 0-4"/></g>
 </svg>
