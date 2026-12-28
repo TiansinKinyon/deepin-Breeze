@@ -1,0 +1,7 @@
+[Icon Theme]
+Name=deepin Breeze
+Author=Tiansin Kinyon
+Comment=Selected deepin icons with Breeze as the base theme
+Inherits=breeze
+FollowsColorScheme=true
+Directories=
