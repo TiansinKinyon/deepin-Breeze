@@ -5,12 +5,12 @@
     <desc>Created with Sketch.</desc>
     <defs>
         <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
-            <stop stop-color="#54FFCD" offset="0%"></stop>
-            <stop stop-color="#23C06D" offset="100%"></stop>
+            <stop stop-color="#ABE8FF" offset="0%"></stop>
+            <stop stop-color="#409EEA" offset="100%"></stop>
         </linearGradient>
         <linearGradient x1="50%" y1="0.599888393%" x2="50%" y2="100%" id="linearGradient-2">
-            <stop stop-color="#23FFBE" offset="0%"></stop>
-            <stop stop-color="#3FDA88" offset="100%"></stop>
+            <stop stop-color="#89DBFF" offset="0%"></stop>
+            <stop stop-color="#60B7FA" offset="100%"></stop>
         </linearGradient>
     </defs>
     <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
@@ -19,7 +19,7 @@
             <path d="M228.994481,38 C231.758953,38 234,40.2327051 234,43.0087109 L234,222.991289 C234,225.757524 231.762583,228 228.994481,228 L27.0055187,228 C24.2410471,228 22,225.767295 22,222.991289 L22,43.0087109 C22,40.2424762 24.2374166,38 27.0055187,38 L228.994481,38 Z" id="path4604" fill="url(#linearGradient-1)"></path>
             <path d="M228.994481,41 C231.758953,41 234,43.2436039 234,45.9930465 L234,220.006953 C234,222.764537 231.762583,225 228.994481,225 L27.0055187,225 C24.2410471,225 22,222.756396 22,220.006953 L22,45.9930465 C22,43.2354631 24.2374166,41 27.0055187,41 L228.994481,41 Z" id="path4604" fill="url(#linearGradient-2)"></path>
             <g id="Group" transform="translate(40.000000, 57.000000)">
-                <rect id="Rectangle" fill="#1FB366" opacity="0.800837862" x="0" y="120" width="176" height="32" rx="5"></rect>
+                <rect id="Rectangle" fill="#308FDF" opacity="0.800837862" x="0" y="120" width="176" height="32" rx="5"></rect>
                 <rect id="Rectangle-190" fill="#000000" opacity="0.1" x="0" y="2" width="32" height="32" rx="5"></rect>
                 <rect id="Rectangle-190" fill="#000000" opacity="0.1" x="0" y="58" width="32" height="32" rx="5"></rect>
                 <rect id="Rectangle-190" fill="#FFFFFF" x="0" y="0" width="32" height="32" rx="5"></rect>

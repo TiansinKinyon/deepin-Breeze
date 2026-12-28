@@ -5,12 +5,12 @@
     <desc>Created with Sketch.</desc>
     <defs>
         <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
-            <stop stop-color="#54FFCD" offset="0%"></stop>
-            <stop stop-color="#23C06D" offset="100%"></stop>
+            <stop stop-color="#ABE8FF" offset="0%"></stop>
+            <stop stop-color="#409EEA" offset="100%"></stop>
         </linearGradient>
         <linearGradient x1="50%" y1="0.599888393%" x2="50%" y2="100%" id="linearGradient-2">
-            <stop stop-color="#23FFBE" offset="0%"></stop>
-            <stop stop-color="#3FDA88" offset="100%"></stop>
+            <stop stop-color="#89DBFF" offset="0%"></stop>
+            <stop stop-color="#60B7FA" offset="100%"></stop>
         </linearGradient>
     </defs>
     <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
@@ -21,7 +21,7 @@
             <rect id="Rectangle-190" fill="#000000" opacity="0.1" x="10" y="15" width="8" height="8" rx="1"></rect>
             <rect id="Rectangle-190" fill="#000000" opacity="0.1" x="10" y="29" width="8" height="8" rx="1"></rect>
             <g id="Group" transform="translate(10.000000, 14.000000)">
-                <rect id="Rectangle" fill="#1FB366" opacity="0.800837862" x="0" y="30" width="44" height="8" rx="1.33333333"></rect>
+                <rect id="Rectangle" fill="#308FDF" opacity="0.800837862" x="0" y="30" width="44" height="8" rx="1.33333333"></rect>
                 <rect id="Rectangle-190" fill="#FFFFFF" x="0" y="0" width="8" height="8" rx="1"></rect>
                 <rect id="Rectangle-190" fill="#FFFFFF" x="0" y="14" width="8" height="8" rx="1"></rect>
             </g>
