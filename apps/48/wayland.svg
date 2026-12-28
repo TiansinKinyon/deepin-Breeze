@@ -1,23 +1,190 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <!-- Generator: Sketch 42 (36781) - http://www.bohemiancoding.com/sketch -->
-    <title>deepin-show-desktop</title>
-    <desc>Created with Sketch.</desc>
-    <defs>
-        <linearGradient x1="50%" y1="0.599888393%" x2="50%" y2="100%" id="linearGradient-1">
-            <stop stop-color="#89DBFF" offset="0%"></stop>
-            <stop stop-color="#60B7FA" offset="100%"></stop>
-        </linearGradient>
-    </defs>
-    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-        <g id="deepin-show-desktop">
-            <image id="Bitmap" x="2.0000017" y="6.0007" width="44" height="40" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAoCAYAAACFFRgXAAAABGdBTUEAA1teXP8meAAAAO1JREFUWAntmU0LAjEMRK0fiCD+/9/pRUTLmmkbXeYc2RQmMFvTQ3g895Qtu17FDs+4SnUsRtPikIdxUVNh/mDAB9a6Hz9OaCxZC2xgLGvgrLDO9QXGBXRnr8YIw6jpgDv2BE83PAFqRxTwv/8qGZZhMqBXgoSEtzIcrpQGyjAJCW9lOFwpDZRhEhLeynC4UhoowyQkvJXhcKU0UIZJSHgrw+FKaaAMk5Dw1g1jHZ+9GuMa+JqYGGwNGHthQJ8tN8vFcrRkqrfBPCx3yxPACD56YCXf1vLjzo7Nq305MorXSPXNu4N7vzkpATj48gE8qhh6Vn6ydQAAAABJRU5ErkJggg=="></image>
-            <path d="M42.8936456,7.0007 C43.5065687,7.0007 44.0000017,7.4941 44.0000017,8.1069 L44.0000017,41.8938 C44.0000017,42.5066 43.5065687,43 42.8936456,43 L5.10635776,43 C4.49343468,43 4.0000017,42.5066 4.0000017,41.8938 L4.0000017,8.1069 C4.0000017,7.4941 4.49343468,7.0007 5.10635776,7.0007 L42.8936456,7.0007 Z" id="path4604" fill="url(#linearGradient-1)"></path>
-            <g id="Group" transform="translate(8.000000, 12.000000)">
-                <rect id="Rectangle" fill="#308FDF" opacity="0.800837862" x="0" y="22" width="32" height="6" rx="1"></rect>
-                <rect id="Rectangle-190" fill="#FFFFFF" x="0" y="0" width="6" height="6" rx="1"></rect>
-                <rect id="Rectangle-190" fill="#FFFFFF" x="0" y="10" width="6" height="6" rx="1"></rect>
-            </g>
-        </g>
-    </g>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="48"
+   height="48"
+   viewBox="0 0 48 48"
+   version="1.1"
+   id="svg2"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="system-run.svg">
+  <metadata
+     id="metadata56">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="2560"
+     inkscape:window-height="1375"
+     id="namedview54"
+     showgrid="true"
+     inkscape:object-nodes="true"
+     inkscape:zoom="13.906433"
+     inkscape:cx="34.812386"
+     inkscape:cy="22.13151"
+     inkscape:window-x="0"
+     inkscape:window-y="36"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2">
+    <inkscape:grid
+       type="xygrid"
+       id="grid4263" />
+  </sodipodi:namedview>
+  <defs
+     id="defs4">
+    <linearGradient
+       id="linearGradient4393">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop8" />
+      <stop
+         style="stop-color:#000000;stop-opacity:0;"
+         offset="1"
+         id="stop10" />
+    </linearGradient>
+    <linearGradient
+       gradientTransform="matrix(1.3333334,0,0,1.1666668,-509.76184,-595.76433)"
+       inkscape:collect="always"
+       xlink:href="#linearGradient4298"
+       id="linearGradient4308"
+       y1="539.79797"
+       y2="527.79797"
+       x2="0"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient4298">
+      <stop
+         style="stop-color:#42a603"
+         id="stop4300" />
+      <stop
+         offset="1"
+         style="stop-color:#78da06"
+         id="stop4302" />
+    </linearGradient>
+    <linearGradient
+       gradientTransform="matrix(1.2499988,0,0,1.2857117,4.0000276,3.4286038)"
+       inkscape:collect="always"
+       xlink:href="#linearGradient4393"
+       id="linearGradient4256"
+       y1="11"
+       x1="5"
+       y2="27"
+       x2="21"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient4643-8"
+       xlink:href="#linearGradient4303-6"
+       y1="543.79797"
+       y2="502.65509"
+       x2="0"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.83333327,0,0,0.81666374,-316.47628,-404.50106)" />
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient4303-6">
+      <stop
+         style="stop-color:#c6cdd1"
+         id="stop4305-7" />
+      <stop
+         offset="1"
+         style="stop-color:#e0e5e7"
+         id="stop4307-0" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient4183"
+       xlink:href="#linearGradient4393"
+       y1="525.79797"
+       y2="540.79797"
+       x1="391.57144"
+       gradientUnits="userSpaceOnUse"
+       x2="406.57147"
+       gradientTransform="matrix(1.2499988,0,0,1.2857117,-476.71382,-659.73887)" />
+  </defs>
+  <rect
+     id="rect4641-5"
+     style="fill:url(#linearGradient4643-8)"
+     height="35.999928"
+     rx="0"
+     y="6.000001"
+     x="4.0000348"
+     width="39.999962" />
+  <path
+     d="m 6,40 36,-26 2,2 -3e-5,25.999963 L 8,42 Z"
+     id="path4167"
+     style="opacity:0.2;fill:url(#linearGradient4183);fill-rule:evenodd"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="cccccc" />
+  <rect
+     id="rect4645-7-7"
+     style="fill:#99a1a7"
+     height="0.99992979"
+     y="41"
+     x="3.9999969"
+     width="39.999939" />
+  <rect
+     id="rect4647-8"
+     style="fill:#566069"
+     height="4.9999995"
+     y="6.000001"
+     x="3.9999969"
+     width="39.999977" />
+  <rect
+     id="rect4649-8"
+     style="fill:#3daee9"
+     height="1.0000002"
+     y="11"
+     x="4.0000811"
+     width="39.99992" />
+  <rect
+     id="rect4653-5"
+     style="fill:#ffffff"
+     height="26.000002"
+     y="14"
+     x="6"
+     width="36" />
+  <rect
+     id="rect4661-1"
+     style="fill:#eff0f1"
+     height="2.9999998"
+     rx="1.5000007"
+     y="7"
+     x="39"
+     width="3.0000014" />
+  <path
+     inkscape:connector-curvature="0"
+     style="opacity:0.2;fill:url(#linearGradient4256);fill-rule:evenodd"
+     id="path4242"
+     d="m 31,27 -12,7 8,8 17,0 0,-2 z"
+     sodipodi:nodetypes="cccccc" />
+  <path
+     inkscape:connector-curvature="0"
+     style="fill:url(#linearGradient4308);fill-rule:evenodd"
+     id="path4237-9"
+     d="m 19,20 0,14 12,-7 z" />
 </svg>
